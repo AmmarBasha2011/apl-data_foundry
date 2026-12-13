@@ -1,0 +1,20 @@
+{
+  "name": "data_foundry",
+  "package": "data-foundry",
+  "version": "1.0.0",
+  "title": "مكتبة data_foundry للغة APL",
+  "description": "مكتبة data_foundry للغة APL. كلمات عربية للغة APL تلف حزمة data_foundry.",
+  "entry": "data_foundry_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "data-foundry"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "data_foundry"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-data_foundry"
+}
